@@ -1,8 +1,7 @@
 # Instructions agent — MesQuestionsCyber
 
 Ce fichier est la **source de vérité** des instructions destinées aux assistants de
-développement (Claude Code, Codex, Junie…). `CLAUDE.md` en est un lien symbolique :
-toute modification se fait ici, dans `AGENTS.md`.
+développement : toute modification se fait ici, dans `AGENTS.md`.
 
 Pour l'architecture détaillée du projet, voir [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
@@ -17,7 +16,7 @@ Pour l'architecture détaillée du projet, voir [`docs/ARCHITECTURE.md`](docs/AR
     - détailler les éventuels risques de sécurité connus ou potentiels.
     - vérifier que la version utilisée est la dernière stable.
     - ne proposer l'installation de la version âgée d'au moins 7 jours.
-- Ne **JAMAIS** commiter au nom de claude ou codex. Mets au nom de l’utilisateur configuré dans git.
+- Ne **JAMAIS** commiter au nom d’un agent IA. Mets au nom de l’utilisateur configuré dans git.
 
 À noter : cette dernière contrainte est déjà partiellement outillée — `pyproject.toml`
 fixe `[tool.uv] exclude-newer = "1 week"`, et Renovate (`.github/renovate.json`) pilote
@@ -88,7 +87,7 @@ Architecture en ports / adaptateurs (voir [`docs/ARCHITECTURE.md`](docs/ARCHITEC
 
 ## Skills disponibles
 
-Versionnés dans `.agents/skills/` (identique à `.claude/skills/`, qui en est un lien symbolique) :
+Versionnés dans `.agents/skills/` :
 
 - `tdd` — cycle Rouge → Vert → Refactor, baby steps stricts.
 - `git` — conventions Git / GitHub de l'équipe (branches, messages de commit, commits atomiques, workflow de contribution).
